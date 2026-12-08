@@ -89,7 +89,7 @@ How I work: **evidence over opinion**, boring infrastructure that stays up, and 
 
 ---
 
-## 🚀 Featured project
+## 🚀 Featured projects
 
 **[Agent Studio](https://github.com/HardCoder404/agent-studio)** · Build, run and debug multi-agent workflows on a canvas &nbsp;·&nbsp; **[Live demo ↗](https://agent-studio-rouge-eta.vercel.app)** · **[Code](https://github.com/HardCoder404/agent-studio)**
 
@@ -98,6 +98,14 @@ How I work: **evidence over opinion**, boring infrastructure that stays up, and 
 * Visual canvas for multi-agent workflows on a LangGraph **execution harness** that saves state after every step, so runs pause for human approval, resume, or **fork from any checkpoint** without re-running earlier calls.
 * Designed an **event-sourced run log** streamed over **WebSockets** with replay on reconnect. One log drives the live canvas, console, timeline, per-node **cost tracking** and OpenTelemetry-style traces.
 * **Evaluation harness** (rule-based scorers, **LLM-as-judge**, failure heatmap, model sweeps that pick the cheapest passing model), **MCP** tools, a **Docker sandbox** and CI with 86 tests. Page loads cut from 1.4 s to 0.25 s.
+
+**[TrueApply](https://github.com/HardCoder404/trueapply)** · Hiring platform where skills are proven, not claimed &nbsp;·&nbsp; **[Live demo ↗](https://trueapply-green.vercel.app)** · **[Code](https://github.com/HardCoder404/trueapply)**
+
+`Next.js 16` `TypeScript` `PostgreSQL` `Drizzle` `pgvector` `Clerk` `Groq` `Vercel`
+
+* Every role shows its salary and a **Reality Score** from a ghost-job check; candidates take a graded, role-specific **skill challenge**, then **defend their own code** in a timed round, so the score holds up even when assistants are used.
+* Recruiters get applicants **ranked by proven skill**, an anonymous talent pool behind **per-company encrypted references**, and live status over **Server-Sent Events**; a career coach answers from **pgvector** retrieval with a local embedding model.
+* Hardened for production: graders isolated from **prompt injection**, per-user daily limits on model calls, verified-domain company teams, time-budgeted cron jobs on Vercel, and **186 unit tests**.
 
 ---
 
